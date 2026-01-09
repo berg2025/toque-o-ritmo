@@ -1,0 +1,24 @@
+{
+  "name": "Toque o Ritmo — Figuras",
+  "short_name": "Toque o Ritmo",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#0f172a",
+  "orientation": "landscape",
+  "description": "Jogo de ritmo: veja as figuras e toque no tempo. Com contagem audível e avaliação por tolerância.",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
